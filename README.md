@@ -6,10 +6,10 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/dkvkvk/breeze-tts-2-desktop">
-        <img src="https://raw.githubusercontent.com/dkvkvk/breeze-tts-2-desktop/main/docs/examples/blue-envelope/workbench.png" alt="声轨工坊 · Breeze TTS">
+        <img src="https://raw.githubusercontent.com/dkvkvk/breeze-tts-2-desktop/main/docs/screenshots/ai-director-workbench.png" alt="声轨工坊 · VoiceTrack Studio">
       </a><br>
-      <strong>声轨工坊 · Breeze TTS</strong><br>
-      <sub>Windows 本地多角色配音、AI 导演分镜与字幕制作，支持 WAV / SRT 导出与按需插件</sub><br>
+      <strong>声轨工坊 · VoiceTrack Studio</strong><br>
+      <sub>Windows 本地多角色配音、AI 导演自动分镜与成品库工作台，支持 WAV / MP3 / 分轨 / SRT 导出与 GitHub 按需插件</sub><br>
       <a href="https://github.com/dkvkvk/breeze-tts-2-desktop">GitHub</a> · <a href="https://github.com/dkvkvk/breeze-tts-2-desktop/releases">下载安装包</a>
     </td>
     <td width="50%" valign="top">
